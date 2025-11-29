@@ -17,6 +17,9 @@ useSeoMeta({
     v-if="page"
     class="relative"
   >
+<Hero/>
+
+
     <div class="hidden lg:block">
       <UColorModeImage
         light="/images/light/line-1.svg"
@@ -34,7 +37,7 @@ useSeoMeta({
       }"
     >
       <template #top>
-        <HeroBackground />
+        <!-- <HeroBackground /> -->
       </template>
 
       <template #title>
